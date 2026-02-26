@@ -6,7 +6,11 @@
     "dev": "next dev --webpack",
     "build": "next build --webpack",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "new:post": "node scripts/new-post.mjs",
+    "new:project": "node scripts/new-project.mjs",
+    "list": "node scripts/list-content.mjs",
+    "delete": "node scripts/delete-content.mjs"
   },
   "dependencies": {
     "@tailwindcss/typography": "^0.5.19",
