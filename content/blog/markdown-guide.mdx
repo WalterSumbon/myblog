@@ -1,0 +1,78 @@
+---
+title: "Markdown 写作指南"
+slug: "markdown-guide"
+description: "本文介绍如何使用 Markdown 和 MDX 编写博客文章，包含常用语法和示例。"
+date: 2026-02-13
+published: true
+tags: ["markdown", "tutorial"]
+---
+
+# Markdown 写作指南
+
+本文展示了博客支持的 Markdown 语法和 MDX 功能。
+
+## 基础语法
+
+### 文本格式
+
+你可以使用 **粗体**、*斜体*、~~删除线~~ 和 `行内代码`。
+
+### 引用
+
+> 好的代码是它自己最好的文档。
+> — Steve McConnell
+
+### 列表
+
+无序列表：
+
+- 第一项
+- 第二项
+  - 嵌套项
+- 第三项
+
+有序列表：
+
+1. 步骤一
+2. 步骤二
+3. 步骤三
+
+## 代码块
+
+支持语法高亮的代码块：
+
+```python
+def fibonacci(n: int) -> list[int]:
+    """Generates the first n Fibonacci numbers."""
+    if n <= 0:
+        return []
+    sequence = [0, 1]
+    for i in range(2, n):
+        sequence.append(sequence[i - 1] + sequence[i - 2])
+    return sequence[:n]
+
+print(fibonacci(10))
+```
+
+```css
+.container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+```
+
+## 表格
+
+| 特性 | 支持情况 |
+|------|---------|
+| 语法高亮 | ✅ |
+| 目录生成 | ✅ |
+| 暗色模式 | ✅ |
+| 评论系统 | ✅ |
+
+## 链接和图片
+
+[访问 Next.js 官网](https://nextjs.org)
+
+以上就是博客支持的主要 Markdown 语法。开始写作吧！
